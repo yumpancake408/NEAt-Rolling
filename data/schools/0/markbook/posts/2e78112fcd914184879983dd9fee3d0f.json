@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "post_id": "2e78112fcd914184879983dd9fee3d0f",
+  "school_id": 0,
+  "created_at": "2026-10-22T10:16:05Z",
+  "updated_at": "2026-10-22T10:17:58Z",
+  "assignment_activities": [
+    {
+      "class_id": 1,
+      "pack_folder": "KS4_Geography_Content_Pack",
+      "lesson_file": "lesson1.json",
+      "lesson_name": "Lesson 1"
+    }
+  ],
+  "students": {
+    "4": {
+      "opened": true,
+      "opened_at": "2026-10-22T10:16:05Z",
+      "last_seen_at": "2026-10-22T10:17:55Z",
+      "completed": false,
+      "completed_at": null,
+      "score": null,
+      "max_score": null,
+      "time_spent_seconds": 0,
+      "activities": {
+        "KS4_Geography_Content_Pack__lesson1.json": {
+          "activity": {
+            "class_id": 1,
+            "pack_folder": "KS4_Geography_Content_Pack",
+            "lesson_file": "lesson1.json",
+            "lesson_name": "Lesson 1"
+          },
+          "opened": true,
+          "opened_at": "2026-10-22T10:17:58Z",
+          "completed": false,
+          "completed_at": null,
+          "score": null,
+          "max_score": null,
+          "time_spent_seconds": 0
+        }
+      },
+      "status": "in_progress"
+    }
+  }
+}

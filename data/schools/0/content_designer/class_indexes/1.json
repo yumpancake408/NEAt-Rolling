@@ -1,0 +1,24 @@
+{
+  "class_id": "1",
+  "updated_at": "2026-10-22T10:09:19Z",
+  "visible_lessons": [
+    {
+      "pack_folder": "KS4_History_Content_Pack",
+      "pack_name": "KS4 History: Weimar and Nazi Germany, 1918\u20131939",
+      "lesson_file": "lesson3.json",
+      "lesson_name": "The Recovery of the Weimar Republic (1924\u20131929)",
+      "topic_count": 3,
+      "published_by": "2",
+      "published_at": "2026-10-22T09:45:01Z"
+    },
+    {
+      "pack_folder": "KS4_Geography_Content_Pack",
+      "pack_name": "KS4_Geography_Content_Pack",
+      "lesson_file": "lesson1.json",
+      "lesson_name": "Lesson 1",
+      "topic_count": 1,
+      "published_by": "2",
+      "published_at": "2026-10-22T10:09:19Z"
+    }
+  ]
+}
