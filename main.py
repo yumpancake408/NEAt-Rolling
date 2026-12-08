@@ -17,6 +17,7 @@ import schools_management as SCH_man
 BASE_DIR = Path(__file__).resolve().parent
 DB_MANAGER = SCH_man.dbmgr()
 AI_ENABLE = True
+SCH = str(BASE_DIR / "data" / "SCH.db")
 if AI_ENABLE:
     ai_m.trigger_thread() #to start the AI.
 
@@ -57,7 +58,7 @@ def get_school_manager(school_internal_id: int) -> SCH_man.accmgr: #func definit
         if manager is not None:
             return manager
 
-        school_db = BASE_DIR / "data" / "SCH.db"
+        school_db = SCH
         with sqlite3.connect(str(school_db)) as connection: #connecting database and searching
             cursor = connection.cursor()
             cursor.execute(
@@ -81,7 +82,7 @@ def get_school_manager(school_internal_id: int) -> SCH_man.accmgr: #func definit
 
     
 def get_admin_email(school_internal_id):
-        school_db = BASE_DIR / "data" / "SCH.db"
+        school_db = SCH
         with sqlite3.connect(str(school_db)) as connection: #hardcoded selecting details.
             cursor = connection.cursor()
             cursor.execute(
@@ -597,7 +598,7 @@ def create_app() -> Flask:
     @app.get("/pick-school")
     def root_school_picker():
         
-        school_db = BASE_DIR/"data"/"SCH.db"
+        school_db = SCH
         schools = []
         try:
             if school_db.exists():
