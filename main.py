@@ -17,7 +17,7 @@ import schools_management as SCH_man
 BASE_DIR = Path(__file__).resolve().parent
 DB_MANAGER = SCH_man.dbmgr()
 AI_ENABLE = True
-SCH = str(BASE_DIR / "data" / "SCH.db")
+SCH = BASE_DIR / "data" / "SCH.db"
 if AI_ENABLE:
     ai_m.trigger_thread() #to start the AI.
 
